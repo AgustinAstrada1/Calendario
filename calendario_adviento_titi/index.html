@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#24101c">
+  <meta name="description" content="Un calendario de Adviento especial para vos.">
+  <title>24 días para mi bebe ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+  <div class="snow-layer" id="snowLayer" aria-hidden="true"></div>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <main>
+    <section class="welcome screen active" id="welcomeScreen">
+      <div class="welcome-card">
+        <div class="eyebrow"><span>✦</span> DICIEMBRE 2026 <span>✦</span></div>
+        <div class="wreath" aria-hidden="true"><span>🎄</span><i>✧</i><b>♡</b></div>
+        <p class="script-intro">Un regalito</p>
+        <h1>24 días<br><em>para vos</em></h1>
+        <p class="welcome-copy">Hice esto para que te acompañe hasta el dia de navidad, te amo</p>
+        <div class="welcome-heart">♥</div>
+        <button class="primary-button" id="startButton">Abrir el calendario <span>→</span></button>
+        <p class="signature">Con todo mi corazon, para Titi</p>
+      </div>
+      <div class="welcome-bottom">UNA SORPRESA PARA CADA DÍA <span>✦</span> 1 — 24 DICIEMBRE</div>
+    </section>
+
+    <section class="calendar-screen screen" id="calendarScreen">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Inicio"><span class="brand-icon">✦</span> 24 días <em>para vos</em></a>
+        <div class="top-actions">
+          <button class="icon-button" id="musicButton" aria-label="Activar música" title="Música">♫</button>
+          <button class="icon-button" id="soundButton" aria-label="Activar o desactivar sonidos" title="Sonidos">♪</button>
+        </div>
+      </header>
+
+      <section class="calendar-heading">
+        <p class="eyebrow"><span>✧</span> NUESTRO DICIEMBRE <span>✧</span></p>
+        <h2>Un regalo cada día<span>.</span></h2>
+        <p>Elegí el regalo de hoy.</p>
+        <div class="progress-wrap">
+          <div class="progress-meta"><span id="progressLabel">La aventura está por comenzar</span><strong id="progressCount">0 / 24</strong></div>
+          <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+        </div>
+      </section>
+
+      <div class="calendar-grid" id="calendarGrid" aria-label="Calendario de Adviento"></div>
+      <footer class="calendar-footer"><span>✧</span> Hecho especialmente para vos <span>♡</span></footer>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <article class="surprise-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Cerrar">×</button>
+      <div class="modal-day" id="modalDay">DÍA 01</div>
+      <div class="modal-decoration" id="modalDecoration">✦</div>
+      <h2 id="modalTitle">Una sorpresa para vos</h2>
+      <div class="modal-content" id="modalContent"></div>
+      <div class="modal-navigation">
+        <button class="text-button" id="backToCalendar">← Volver al calendario</button>
+        <span class="modal-heart">♥</span>
+      </div>
+    </article>
+  </div>
+
+  <audio id="backgroundMusic" loop preload="none">
+    <source src="assets/music/navidad.mp3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
